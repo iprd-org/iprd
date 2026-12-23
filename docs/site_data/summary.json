@@ -1,5 +1,5 @@
 {
-  "total_stations": 24708,
+  "total_stations": 24846,
   "total_countries": 225,
   "countries": [
     {
@@ -16,7 +16,7 @@
     },
     {
       "code": "CO",
-      "count": 1375
+      "count": 1513
     },
     {
       "code": "FR",
@@ -908,55 +908,55 @@
     "top_genres": [
       {
         "name": "pop",
-        "count": 5079
+        "count": 5093
       },
       {
         "name": "news",
-        "count": 4409
+        "count": 4428
       },
       {
         "name": "talk",
-        "count": 3537
+        "count": 3540
       },
       {
         "name": "hits",
-        "count": 3198
+        "count": 3203
       },
       {
         "name": "rock",
-        "count": 2501
+        "count": 2509
       },
       {
         "name": "world",
-        "count": 2003
+        "count": 2008
       },
       {
         "name": "variety",
-        "count": 1929
+        "count": 1941
       },
       {
         "name": "oldies",
-        "count": 1228
+        "count": 1237
       },
       {
         "name": "christian",
-        "count": 1142
+        "count": 1162
+      },
+      {
+        "name": "dance",
+        "count": 1056
       },
       {
         "name": "contemporary",
         "count": 1054
       },
       {
-        "name": "dance",
-        "count": 1052
-      },
-      {
         "name": "80s",
-        "count": 972
+        "count": 985
       },
       {
         "name": "community",
-        "count": 928
+        "count": 950
       },
       {
         "name": "top 40",
@@ -964,31 +964,31 @@
       },
       {
         "name": "folk",
-        "count": 831
+        "count": 832
       },
       {
         "name": "90s",
-        "count": 685
+        "count": 697
       },
       {
         "name": "classical",
-        "count": 683
+        "count": 686
       },
       {
         "name": "alternative",
-        "count": 678
+        "count": 682
+      },
+      {
+        "name": "religious",
+        "count": 673
       },
       {
         "name": "adult",
         "count": 673
       },
       {
-        "name": "religious",
-        "count": 666
-      },
-      {
         "name": "jazz",
-        "count": 634
+        "count": 635
       },
       {
         "name": "public",
@@ -996,15 +996,15 @@
       },
       {
         "name": "electronic",
-        "count": 576
+        "count": 579
       },
       {
         "name": "culture",
-        "count": 557
+        "count": 565
       },
       {
         "name": "sports",
-        "count": 498
+        "count": 503
       },
       {
         "name": "country",
@@ -1012,7 +1012,7 @@
       },
       {
         "name": "latino",
-        "count": 443
+        "count": 471
       },
       {
         "name": "70s",
@@ -1024,11 +1024,11 @@
       },
       {
         "name": "hip hop",
-        "count": 374
+        "count": 375
       },
       {
         "name": "house",
-        "count": 374
+        "count": 375
       },
       {
         "name": "electro",
@@ -1036,11 +1036,15 @@
       },
       {
         "name": "latin",
-        "count": 316
+        "count": 321
       },
       {
         "name": "indie",
         "count": 312
+      },
+      {
+        "name": "salsa",
+        "count": 298
       },
       {
         "name": "blues",
@@ -1051,16 +1055,12 @@
         "count": 286
       },
       {
-        "name": "salsa",
-        "count": 285
-      },
-      {
         "name": "traffic",
         "count": 265
       },
       {
         "name": "gospel",
-        "count": 255
+        "count": 264
       },
       {
         "name": "r'n'b",
@@ -1091,16 +1091,16 @@
         "count": 205
       },
       {
+        "name": "metal",
+        "count": 204
+      },
+      {
         "name": "new country",
         "count": 203
       },
       {
-        "name": "metal",
-        "count": 201
-      },
-      {
         "name": "urban",
-        "count": 200
+        "count": 201
       },
       {
         "name": "french",
@@ -1108,5 +1108,5 @@
       }
     ]
   },
-  "updated": "2026-12-16T11:31:16Z"
+  "updated": "2026-12-23T05:37:17Z"
 }
