@@ -1,5 +1,5 @@
 {
-  "total_stations": 24846,
+  "total_stations": 24960,
   "total_countries": 225,
   "countries": [
     {
@@ -16,7 +16,7 @@
     },
     {
       "code": "CO",
-      "count": 1513
+      "count": 1627
     },
     {
       "code": "FR",
@@ -908,43 +908,43 @@
     "top_genres": [
       {
         "name": "pop",
-        "count": 5093
+        "count": 5111
       },
       {
         "name": "news",
-        "count": 4428
+        "count": 4445
       },
       {
         "name": "talk",
-        "count": 3540
+        "count": 3542
       },
       {
         "name": "hits",
-        "count": 3203
+        "count": 3205
       },
       {
         "name": "rock",
-        "count": 2509
+        "count": 2511
       },
       {
         "name": "world",
-        "count": 2008
+        "count": 2017
       },
       {
         "name": "variety",
-        "count": 1941
+        "count": 1950
       },
       {
         "name": "oldies",
-        "count": 1237
+        "count": 1241
       },
       {
         "name": "christian",
-        "count": 1162
+        "count": 1184
       },
       {
         "name": "dance",
-        "count": 1056
+        "count": 1060
       },
       {
         "name": "contemporary",
@@ -952,23 +952,23 @@
       },
       {
         "name": "80s",
-        "count": 985
+        "count": 997
       },
       {
         "name": "community",
-        "count": 950
+        "count": 965
       },
       {
         "name": "top 40",
-        "count": 907
+        "count": 908
       },
       {
         "name": "folk",
-        "count": 832
+        "count": 836
       },
       {
         "name": "90s",
-        "count": 697
+        "count": 705
       },
       {
         "name": "classical",
@@ -976,11 +976,11 @@
       },
       {
         "name": "alternative",
-        "count": 682
+        "count": 684
       },
       {
         "name": "religious",
-        "count": 673
+        "count": 677
       },
       {
         "name": "adult",
@@ -988,7 +988,7 @@
       },
       {
         "name": "jazz",
-        "count": 635
+        "count": 636
       },
       {
         "name": "public",
@@ -996,27 +996,27 @@
       },
       {
         "name": "electronic",
-        "count": 579
+        "count": 582
       },
       {
         "name": "culture",
-        "count": 565
+        "count": 569
       },
       {
         "name": "sports",
-        "count": 503
+        "count": 504
+      },
+      {
+        "name": "latino",
+        "count": 487
       },
       {
         "name": "country",
         "count": 479
       },
       {
-        "name": "latino",
-        "count": 471
-      },
-      {
         "name": "70s",
-        "count": 402
+        "count": 403
       },
       {
         "name": "ambient",
@@ -1024,11 +1024,11 @@
       },
       {
         "name": "hip hop",
-        "count": 375
+        "count": 376
       },
       {
         "name": "house",
-        "count": 375
+        "count": 376
       },
       {
         "name": "electro",
@@ -1036,7 +1036,7 @@
       },
       {
         "name": "latin",
-        "count": 321
+        "count": 328
       },
       {
         "name": "indie",
@@ -1044,7 +1044,7 @@
       },
       {
         "name": "salsa",
-        "count": 298
+        "count": 306
       },
       {
         "name": "blues",
@@ -1055,16 +1055,16 @@
         "count": 286
       },
       {
+        "name": "gospel",
+        "count": 274
+      },
+      {
         "name": "traffic",
         "count": 265
       },
       {
-        "name": "gospel",
-        "count": 264
-      },
-      {
         "name": "r'n'b",
-        "count": 252
+        "count": 254
       },
       {
         "name": "chillout",
@@ -1076,7 +1076,7 @@
       },
       {
         "name": "disco",
-        "count": 229
+        "count": 230
       },
       {
         "name": "noticias",
@@ -1100,7 +1100,7 @@
       },
       {
         "name": "urban",
-        "count": 201
+        "count": 202
       },
       {
         "name": "french",
@@ -1108,5 +1108,5 @@
       }
     ]
   },
-  "updated": "2026-12-23T05:37:17Z"
+  "updated": "2026-12-30T05:47:56Z"
 }
